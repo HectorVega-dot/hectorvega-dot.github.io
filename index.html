@@ -79,7 +79,7 @@
 		<a-marker type="pattern" url="assets/pattern-CovertArtboard3.patt">
 		
 			<a-entity position="0.25 0.5 0.25"
-				animation="property: scale; from: 1 1 1; to: 3 3 3; dir: alternate; loop: true; dur: 4500; easing: easeInOutSine">
+				animation__scale="property: scale; from: 1 1 1; to: 3 3 3; dir: alternate; loop: true; dur: 4500; easing: easeInOutSine">
 			
 			<a-entity rotation="90 0 0">
 	
@@ -103,7 +103,7 @@
 		
 			<a-entity position="0.25 0.5 0.25"
 				animation__hop="property: position; from: 0 0.25 0; to: 0 1.75 0; dir: alternate; loop: true; dur: 6500; easing: easeInOutSine"
-				animation="property: scale; from: 1 1 1; to: 3 2 2.5; dir: alternate; loop: true; dur: 5500; easing: easeInOutSine"">
+				animation__scale="property: scale; from: 1 1 1; to: 3 2 2.5; dir: alternate; loop: true; dur: 5500; easing: easeInOutSine">
 			
 			<a-entity rotation="90 0 0">
 	
@@ -126,9 +126,10 @@
 		<a-marker type="pattern" url="assets/pattern-CovertArtboard5.patt">
 		
 			<a-entity position="0.25 0.5 0.25"
-				animation__spin="property: rotation; to: -180 0 90; loop: true; dur: 5000; easing: linear">
+				animation__move="property: position; from: 0 0 0; to: 3.5 0 0; dir: alternate; loop: true; dur: 6500; easing: easeInOutSine"
+				animation__scale="property: scale; from: 3 3 3; to: 0 0 0; dir: alternate; loop: true; dur: 5500; easing: easeInOutSine">
 			
-			<a-entity rotation="-180 0 90">
+			<a-entity rotation="90 0 0">
 	
 	
 			<a-text value="IF YOU JUST WAIT FOR THE DAY"
